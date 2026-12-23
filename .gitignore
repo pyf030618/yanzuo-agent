@@ -1,0 +1,12 @@
+.yanzuo/
+.private/
+*.key
+*.pem
+.env*
+__pycache__/
+*.pyc
+*.log
+*.sqlite*
+*.jsonl
+*.zip
+node_modules/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "研作协作室"
+  short_description: "在当前会话配对研作房间，向指定成员提问并核对收到的回复"
+  default_prompt: "请用 $yanzuo-room 帮我接入指定的研作房间，先检查客户端能力并核对服务地址。"
